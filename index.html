@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f8a4c">
+  <meta name="description" content="Paw Quest: a playful English revision game for Unit 2 · Animal World.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Paw Quest">
+  <meta name="format-detection" content="telephone=no">
+  <title>Paw Quest · Unit 2 · Animal World</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="home">
+  <header class="topbar">
+    <button type="button" id="camp" class="btn camp" hidden><span aria-hidden="true">⬅</span> Camp</button>
+    <div class="brand" id="brand"><span aria-hidden="true">🐯</span> Paw Quest</div>
+    <div class="chips">
+      <span class="chip" id="stars" aria-label="0 stars"><span aria-hidden="true">⭐</span> <b id="star-count">0</b></span>
+      <span class="chip streak" id="streak" hidden></span>
+      <button type="button" id="mute" class="icon-btn" aria-pressed="false" aria-label="Sound effects on">🔈</button>
+    </div>
+  </header>
+  <div class="notices">
+    <div id="storage-notice" class="notice" role="status" hidden><span></span><button type="button" class="notice-x" aria-label="Dismiss message">✕</button></div>
+    <div id="audio-notice" class="notice" role="status" hidden><span></span><button type="button" class="notice-x" aria-label="Dismiss message">✕</button></div>
+    <div id="audio-session-notice" class="notice" role="status" hidden><span></span><button type="button" class="notice-x" aria-label="Dismiss message">✕</button></div>
+  </div>
+  <main id="screen" tabindex="-1" aria-label="Paw Quest">
+    <noscript><p class="panel center">Paw Quest needs JavaScript turned on to play.</p></noscript>
+  </main>
+  <div id="sheet" class="sheet" hidden></div>
+  <canvas id="confetti" aria-hidden="true" hidden></canvas>
+  <audio id="voice" preload="none"></audio>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
